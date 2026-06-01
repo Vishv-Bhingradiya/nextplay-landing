@@ -8,10 +8,6 @@ interface TubesBackgroundProps {
   enableClickInteraction?: boolean;
 }
 
-/**
- * Premium 3D Tubes Background Component
- * Features neon tubes that follow cursor movement with interactive color randomization
- */
 export function TubesBackground({
   children,
   className,
